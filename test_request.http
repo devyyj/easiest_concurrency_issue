@@ -1,0 +1,27 @@
+# 공유 변수 테스트
+GET http://localhost:8080/variable/stock
+###
+POST http://localhost:8080/variable/stock
+###
+POST http://localhost:8080/variable/stock-reset
+###
+GET http://localhost:8080/variable/stock-atomic
+###
+POST http://localhost:8080/variable/stock-atomic
+
+# 공유 DB 테스트
+# 기본 (basci)
+###
+POST http://localhost:8080/basic/stock
+###
+POST http://localhost:8080/basic/stock-tran
+
+# 낙관적락 (optimistic)
+###
+POST http://localhost:8080/opti/stock
+
+# 비관적락
+###
+POST http://localhost:8080/pessi/stock
+###
+POST http://localhost:8080/pessi/stock-business
